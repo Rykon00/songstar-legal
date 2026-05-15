@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Songstar</title>
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <div class="container">
+
+    <h1>Privacy Policy</h1>
+    <p class="subtitle">Songstar &mdash; Last updated: May 15, 2026</p>
+
+    <h2>Overview</h2>
+    <p>
+      Songstar (&ldquo;the app&rdquo;) is developed and maintained by Til Meinel (&ldquo;the developer&rdquo;).
+      This policy explains what data the app accesses, how it is used, and your rights.
+    </p>
+
+    <h2>Data We Access</h2>
+
+    <h3>Spotify Account Data</h3>
+    <p>
+      Songstar connects to your Spotify account via OAuth&nbsp;2.0 (PKCE).
+      The app requests the following Spotify permissions:
+    </p>
+    <table>
+      <thead>
+        <tr><th>Scope</th><th>Purpose</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>user-read-private</code></td><td>Verify Spotify Premium subscription</td></tr>
+        <tr><td><code>user-read-email</code></td><td>Display account email in Settings</td></tr>
+        <tr><td><code>playlist-read-private</code></td><td>Read your private playlists for import</td></tr>
+        <tr><td><code>playlist-read-collaborative</code></td><td>Read collaborative playlists for import</td></tr>
+        <tr><td><code>user-read-playback-state</code></td><td>Snapshot your pre-Songstar playback context so it can be restored later</td></tr>
+        <tr><td><code>user-modify-playback-state</code></td><td>Control playback during the game and restore your previous music on exit</td></tr>
+      </tbody>
+    </table>
+    <p>
+      The app does <strong>not</strong> access your Spotify listening history, followers,
+      or any data beyond what is listed above.
+    </p>
+
+    <h3>Data Stored on Your Device</h3>
+    <table>
+      <thead>
+        <tr><th>Data</th><th>Storage</th><th>Purpose</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Spotify access token</td>
+          <td>EncryptedSharedPreferences (AES-256-GCM)</td>
+          <td>Maintain login session</td>
+        </tr>
+        <tr>
+          <td>Spotify refresh token</td>
+          <td>EncryptedSharedPreferences (AES-256-GCM)</td>
+          <td>Renew access token</td>
+        </tr>
+        <tr>
+          <td>Highscore</td>
+          <td>Plain SharedPreferences</td>
+          <td>Save your best score locally</td>
+        </tr>
+        <tr>
+          <td>Auth state flags</td>
+          <td>Plain SharedPreferences</td>
+          <td>Track login status</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>All data is stored <strong>locally on your device only</strong>.</p>
+
+    <h2>Data We Do NOT Collect</h2>
+    <ul>
+      <li>The developer does <strong>not</strong> collect, store, or transmit any personal data to external servers.</li>
+      <li>The app has <strong>no backend server</strong> of its own.</li>
+      <li>The app contains <strong>no analytics, no crash reporting, no advertising SDKs</strong>.</li>
+      <li>No data is shared with third parties beyond Spotify (for authentication and playback).</li>
+    </ul>
+
+    <h2>Third-Party Services</h2>
+
+    <h3>Spotify</h3>
+    <p>
+      Songstar uses the Spotify Web API.
+      By using Songstar, you are also subject to
+      <a href="https://www.spotify.com/legal/privacy-policy/" target="_blank" rel="noopener">Spotify&rsquo;s Privacy Policy</a>.
+    </p>
+    <p>
+      The app communicates exclusively with Spotify&rsquo;s official API endpoints
+      (<code>api.spotify.com</code>, <code>accounts.spotify.com</code>) over HTTPS.
+    </p>
+
+    <h2>Data Retention &amp; Deletion</h2>
+    <p>All data is stored locally on your device. To delete all app data:</p>
+    <p>
+      <strong>Android Settings &rarr; Apps &rarr; Songstar &rarr; Storage &rarr; Clear Data</strong>
+    </p>
+    <p>This removes all stored tokens and your highscore.</p>
+    <p>
+      Revoking Spotify access:
+      <strong>open.spotify.com &rarr; Account &rarr; Security and privacy &rarr; Manage apps &rarr; Songstar &rarr; Remove access</strong>
+    </p>
+
+    <h2>Children&rsquo;s Privacy</h2>
+    <p>
+      Songstar does not knowingly collect data from children under 13.
+      The app requires a Spotify account, which itself requires users to be at least 13 years old.
+    </p>
+
+    <h2>Changes to This Policy</h2>
+    <p>
+      If this policy changes, the updated version will be published at the same URL
+      with a new &ldquo;Last updated&rdquo; date.
+    </p>
+
+    <h2>Contact</h2>
+    <div class="contact-block">
+      <p>Questions about this privacy policy:</p>
+      <p><strong>Til Meinel</strong> &mdash; <a href="mailto:meinel.til0@gmail.com">meinel.til0@gmail.com</a></p>
+    </div>
+
+    <p class="canonical-url">
+      Permanent URL: <a href="https://rykon00.github.io/songstar-legal/privacy/">https://rykon00.github.io/songstar-legal/privacy/</a>
+    </p>
+
+  </div>
+</body>
+</html>
